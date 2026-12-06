@@ -1,0 +1,22 @@
+训练词重要性模型…
+模型就绪：529 个词样本，23 个参数
+可用段 50
+{
+  "n_segments": 30,
+  "rule": {
+    "recall_labeled": 0.195,
+    "precision_labeled": 0.2235,
+    "recall_top20": 0.1949,
+    "precision_top20": 0.1949
+  },
+  "ridge_loo": {
+    "recall_labeled": 0.5314,
+    "precision_labeled": 0.5976,
+    "recall_top20": 0.5186,
+    "precision_top20": 0.5186
+  },
+  "random_baseline": {
+    "recall_top20": 0.2,
+    "precision_top20": 0.2
+  }
+}

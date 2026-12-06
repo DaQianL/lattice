@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Lattice 分析台 v10</title>
+<style>
+:root {
+  --bg: #F4F6FA; --card: #FFFFFF; --border: #E5E9F0;
+  --text: #1F2430; --sub: #6B7280;
+  --blue: #4F6BED; --purple: #8B5CF6; --teal: #0EA5A4;
+  --green: #16A34A; --amber: #D97706; --red: #DC2626;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text);
+       font-family: "Microsoft YaHei", system-ui, sans-serif; padding: 24px 32px 60px; }
+header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px; flex-wrap: wrap; }
+header h1 { font-size: 21px; }
+header .ver { font-size: 12px; color: var(--blue); font-weight: bold; }
+header .note { font-size: 12px; color: var(--sub); }
+
+.search { display: flex; gap: 10px; margin: 16px 0 8px; flex-wrap: wrap; }
+.search input { flex: 1; min-width: 320px; padding: 11px 14px; font-size: 14px;
+  border: 1px solid var(--border); border-radius: 9px; outline: none; font-family: inherit;
+  background: var(--card); }
+.search input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(79,107,237,.12); }
+.search button { padding: 11px 24px; font-size: 14px; border: none; border-radius: 9px;
+  background: var(--blue); color: #fff; cursor: pointer; font-family: inherit; font-weight: 500; }
+.search button:disabled { opacity: .55; cursor: default; }
+.examples { font-size: 12px; color: var(--sub); margin-bottom: 18px; line-height: 2; }
+.examples span { color: var(--blue); cursor: pointer; margin-right: 14px;
+  border-bottom: 1px dashed #C7D2F7; }
+.examples span:hover { color: #3350D0; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+        padding: 16px 18px; }
+.card.full { grid-column: 1 / -1; }
+.card h2 { font-size: 14.5px; margin-bottom: 3px; }
+.card .desc { font-size: 12px; color: var(--sub); margin-bottom: 12px; line-height: 1.6; }
+.hidden { display: none; }
+
+.skel { font-family: Consolas, monospace; font-size: 16px; color: var(--text);
+  background: #F0F4FF; border-left: 3px solid var(--blue); padding: 12px 16px;
+  border-radius: 6px; line-height: 1.7; word-break: break-word; }
+
+table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+th { text-align: left; font-weight: 500; color: var(--sub); font-size: 11.5px;
+     padding: 6px 8px; border-bottom: 1px solid var(--border); }
+td { padding: 7px 8px; border-bottom: 1px solid #F1F4F9; }
+tr:last-child td { border-bottom: none; }
+td.mono, th.mono { font-family: Consolas, monospace; text-align: right; }
+.role { font-size: 11px; padding: 2px 8px; border-radius: 5px; background: #EEF3FA;
+        color: var(--blue); white-space: nowrap; }
+.role.r-结果, .role.r-转折 { background: #FDECEC; color: var(--red); }
+.role.r-原因, .role.r-条件 { background: #FFF3E0; color: var(--amber); }
+.role.r-先行, .role.r-后续, .role.r-让步, .role.r-主句 { background: #E7F6EC; color: var(--green); }
+
+.wlist { max-height: 420px; overflow-y: auto; }
+.wrow { display: flex; align-items: center; gap: 8px; padding: 4px 6px;
+        border-radius: 5px; font-size: 12.5px; }
+.wrow.keep { background: #F0F9F3; }
+.wrow .wd { width: 116px; font-family: Consolas, monospace; overflow: hidden;
+            text-overflow: ellipsis; white-space: nowrap; }
+.wrow .rl { width: 52px; font-size: 11px; color: var(--sub); }
+.wrow .bar { flex: 1; height: 7px; background: #EDF1F7; border-radius: 4px; overflow: hidden; }
+.wrow .bar i { display: block; height: 100%; background: #C7D2F7; }
+.wrow.keep .bar i { background: var(--green); }
+.wrow .sc { width: 44px; text-align: right; font-family: Consolas, monospace;
+            font-size: 11.5px; color: var(--sub); }
+
+pre.prompt { background: #F7F9FC; border: 1px solid var(--border); border-radius: 8px;
+  padding: 14px 16px; font-size: 12.5px; line-height: 1.85; white-space: pre-wrap;
+  font-family: Consolas, monospace; color: var(--text); }
+.copy { float: right; font-size: 11.5px; padding: 4px 12px; border: 1px solid var(--border);
+  background: var(--card); border-radius: 6px; cursor: pointer; font-family: inherit;
+  color: var(--sub); }
+.copy:hover { color: var(--blue); border-color: var(--blue); }
+
+.meta { font-size: 11.5px; color: var(--sub); margin-top: 10px; }
+
+.crow { display: flex; align-items: baseline; gap: 10px; padding: 7px 10px;
+        border-radius: 6px; margin-bottom: 6px; background: #F7F9FC; }
+.crow .clabel { flex: 0 0 34px; font-size: 11.5px; font-weight: 500; color: var(--blue);
+                font-family: Consolas, monospace; }
+.crow .ctext { flex: 1; font-size: 13px; line-height: 1.7; font-family: Consolas, monospace;
+               word-break: break-word; }
+.crow .cnum { flex: 0 0 46px; text-align: right; font-size: 11px; color: var(--sub);
+              font-family: Consolas, monospace; }
+.err { color: var(--red); font-size: 13px; padding: 12px; }
+.spin { display: inline-block; width: 13px; height: 13px; border: 2px solid #fff;
+  border-top-color: transparent; border-radius: 50%; animation: sp .7s linear infinite;
+  vertical-align: -2px; margin-right: 6px; }
+@keyframes sp { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Lattice 分析台</h1>
+  <span class="ver">v10</span>
+  <span class="note">输入一句英文 → 结构骨架 + 词信息权重 + 关系</span>
+</header>
+
+<div class="search">
+  <input id="q" placeholder="输入一句英文，例如 Because the road was closed, the bus was delayed.">
+  <button id="go">分析</button>
+</div>
+<div class="examples">
+  试试：
+  <span>She ate a lot, so she felt sick.</span>
+  <span>Although it was raining, we went out.</span>
+  <span>He worked hard but failed.</span>
+  <span>If you study hard, you will pass the exam.</span>
+</div>
+
+<div id="err" class="err hidden"></div>
+
+<div id="out" class="hidden">
+  <div class="grid">
+
+    <div class="card full">
+      <h2>骨架函数 <button class="copy" data-t="skel">复制</button></h2>
+      <div class="desc">整句的逻辑结构：哪个区间是什么角色，区间之间是什么关系</div>
+      <div class="skel" id="skel"></div>
+    </div>
+
+    <div class="card">
+      <h2>分句 · 角色 · 权重</h2>
+      <div class="desc">每个逻辑单元的中心词与三类关系权重</div>
+      <table>
+        <thead><tr><th>#</th><th>角色</th><th>区间</th><th>中心词</th>
+          <th class="mono">因果</th><th class="mono">目的</th><th class="mono">承接</th></tr></thead>
+        <tbody id="nodes"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>区间关系</h2>
+      <div class="desc">区间与区间之间的逻辑连接</div>
+      <table>
+        <thead><tr><th>从</th><th>到</th><th>关系</th><th class="mono">置信</th><th>依据</th></tr></thead>
+        <tbody id="edges"></tbody>
+      </table>
+      <div class="meta" id="nometa"></div>
+    </div>
+
+    <div class="card">
+      <h2>词信息权重</h2>
+      <div class="desc" id="wdesc">按权重排序，绿色为保留的前 20%</div>
+      <div class="wlist" id="words"></div>
+    </div>
+
+    <div class="card">
+      <h2>信息压缩</h2>
+      <div class="desc">先保住骨架必需成分（各区间中心词 + 连接词），再按权重补足到目标比例</div>
+      <div id="comp"></div>
+      <div class="meta" id="cmeta"></div>
+    </div>
+
+    <div class="card full">
+      <h2>结构提示词 <button class="copy" data-t="prompt">复制</button></h2>
+      <div class="desc">可直接贴进 LLM 的 system prompt</div>
+      <pre class="prompt" id="prompt"></pre>
+    </div>
+
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let last = null;
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+}
+
+async function run() {
+  const text = $('q').value.trim();
+  if (!text) return;
+  $('go').disabled = true;
+  $('go').innerHTML = '<span class="spin"></span>分析中';
+  $('err').classList.add('hidden');
+
+  try {
+    const r = await fetch('/api/analyze', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({text})
+    });
+    const d = await r.json();
+    if (d.error) throw new Error(d.error);
+    last = d;
+    render(d);
+    $('out').classList.remove('hidden');
+  } catch (e) {
+    $('err').textContent = '出错：' + e.message;
+    $('err').classList.remove('hidden');
+  } finally {
+    $('go').disabled = false;
+    $('go').textContent = '分析';
+  }
+}
+
+function render(d) {
+  $('skel').textContent = d.skeleton || '（未识别出结构）';
+
+  $('nodes').innerHTML = d.nodes.map((n, i) => `
+    <tr>
+      <td>${i}</td>
+      <td><span class="role r-${esc(n.role)}">${esc(n.role)}</span></td>
+      <td>${esc(n.span)}</td>
+      <td class="mono" style="text-align:left">${esc(n.head)}</td>
+      <td class="mono">${n.w[0].toFixed(1)}</td>
+      <td class="mono">${n.w[1].toFixed(1)}</td>
+      <td class="mono">${n.w[2].toFixed(1)}</td>
+    </tr>`).join('');
+
+  $('edges').innerHTML = d.edges.length
+    ? d.edges.map(e => `
+      <tr>
+        <td>${esc(d.nodes[e.from].role)}</td>
+        <td>${esc(d.nodes[e.to].role)}</td>
+        <td><span class="role r-${esc(e.type)}">${esc(e.type)}</span></td>
+        <td class="mono">${e.score.toFixed(2)}</td>
+        <td>${esc(e.src)}${e.conn ? '：' + esc(e.conn) : ''}</td>
+      </tr>`).join('')
+    : '<tr><td colspan="5" style="color:var(--sub)">单区间，无跨区间关系</td></tr>';
+
+  $('wdesc').textContent =
+    `按权重排序，绿色为保留的前 ${d.keep_n}/${d.total_n} 词`;
+
+  $('words').innerHTML = d.tokens.map(t => `
+    <div class="wrow ${t.keep ? 'keep' : ''}">
+      <span class="wd">${esc(t.w)}</span>
+      <span class="rl">${esc(t.role_cn)}</span>
+      <span class="bar"><i style="width:${(t.score * 100).toFixed(0)}%"></i></span>
+      <span class="sc">${t.score.toFixed(2)}</span>
+    </div>`).join('');
+
+  const comp = d.compressed || {};
+  $('comp').innerHTML = ['50','30','20','10'].map(k => {
+    const c = comp[k];
+    if (!c) return '';
+    return `<div class="crow">
+      <span class="clabel">${k}%</span>
+      <span class="ctext">${esc(c.text)}</span>
+      <span class="cnum">${c.n}/${c.total}</span>
+    </div>`;
+  }).join('');
+  $('cmeta').textContent = d.must_words && d.must_words.length
+    ? '必保词：' + d.must_words.join('、')
+    : '';
+
+  $('prompt').textContent = d.prompt || '';
+  $('nometa').textContent = d.meta ? `模型：${d.meta.model}` : '';
+}
+
+$('go').onclick = run;
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') run(); });
+
+document.querySelectorAll('.examples span').forEach(s => {
+  s.onclick = () => { $('q').value = s.textContent; run(); };
+});
+
+document.querySelectorAll('.copy').forEach(b => {
+  b.onclick = async () => {
+    const id = b.dataset.t;
+    const txt = id === 'skel' ? $('skel').textContent : $('prompt').textContent;
+    try {
+      await navigator.clipboard.writeText(txt);
+      const old = b.textContent; b.textContent = '已复制';
+      setTimeout(() => b.textContent = old, 1200);
+    } catch (e) { b.textContent = '复制失败'; }
+  };
+});
+
+$('q').value = 'Because the road was closed, the bus was delayed.';
+run();
+</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "n_samples": 20000,
+    "vocab": 1500,
+    "seq_len": 24
+  },
+  "groups": {
+    "baseline 无偏置": {
+      "epochs": [
+        {
+          "ep": 2,
+          "loss": 4.0643,
+          "train_acc": 0.272
+        },
+        {
+          "ep": 4,
+          "loss": 3.7955,
+          "train_acc": 0.289
+        },
+        {
+          "ep": 6,
+          "loss": 3.3768,
+          "train_acc": 0.315
+        },
+        {
+          "ep": 8,
+          "loss": 2.8704,
+          "train_acc": 0.35
+        }
+      ],
+      "holdout_acc": 0.216,
+      "perplexity": 136.27,
+      "lambda": 0.0
+    },
+    "+bias 有偏置": {
+      "epochs": [
+        {
+          "ep": 2,
+          "loss": 4.0728,
+          "train_acc": 0.272
+        },
+        {
+          "ep": 4,
+          "loss": 3.8166,
+          "train_acc": 0.286
+        },
+        {
+          "ep": 6,
+          "loss": 3.419,
+          "train_acc": 0.309
+        },
+        {
+          "ep": 8,
+          "loss": 2.9342,
+          "train_acc": 0.346
+        }
+      ],
+      "holdout_acc": 0.215,
+      "perplexity": 136.12,
+      "lambda": 0.5
+    }
+  },
+  "conclusion": "两组留出准确率/困惑度几乎相同，可学习 λ 停在初值 0.5 → 把关系函数 f_k 作为注意力偏置，在本实验设置下没有带来增益"
+}

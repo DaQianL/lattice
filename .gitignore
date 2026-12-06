@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+*.log
+!logs/*.log
+dist/
+*.zip
+_plot_test.png
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 本项目不随包的数据（体积大或不可再分发，见 NOTICE.md）
+data/corpus/
+data/corpus3/
+data/corpus4/
+data/corpus5/
+data/_kg/

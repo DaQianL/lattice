@@ -1,0 +1,122 @@
+{
+  "n_segments": 10,
+  "n_evaluated": 6,
+  "ratio": 0.2,
+  "history_reported": {
+    "mean_recall": 0.779,
+    "mean_precision": 0.55
+  },
+  "recomputed": {
+    "rule": {
+      "mean_recall": 0.4887,
+      "mean_precision": 0.3875
+    },
+    "ridge": {
+      "mean_recall": 0.866,
+      "mean_precision": 0.6699
+    },
+    "ridge_loo": {
+      "mean_recall": 0.7643,
+      "mean_precision": 0.5931
+    }
+  },
+  "per_segment": [
+    {
+      "tid": "259",
+      "error": "分词无法对齐",
+      "n_tokens": 48,
+      "n_spacy": 44
+    },
+    {
+      "tid": "272",
+      "n_words": 49,
+      "n_important": 7,
+      "keep": 10,
+      "recall_rule": 0.5714,
+      "precision_rule": 0.4,
+      "recall_ridge": 0.8571,
+      "precision_ridge": 0.6,
+      "recall_ridge_loo": 0.7143,
+      "precision_ridge_loo": 0.5
+    },
+    {
+      "tid": "288",
+      "n_words": 40,
+      "n_important": 5,
+      "keep": 8,
+      "recall_rule": 0.2,
+      "precision_rule": 0.125,
+      "recall_ridge": 1.0,
+      "precision_ridge": 0.625,
+      "recall_ridge_loo": 0.8,
+      "precision_ridge_loo": 0.5
+    },
+    {
+      "tid": "290",
+      "n_words": 49,
+      "n_important": 8,
+      "keep": 10,
+      "recall_rule": 0.375,
+      "precision_rule": 0.3,
+      "recall_ridge": 0.75,
+      "precision_ridge": 0.6,
+      "recall_ridge_loo": 0.75,
+      "precision_ridge_loo": 0.6
+    },
+    {
+      "tid": "291",
+      "n_words": 41,
+      "n_important": 7,
+      "keep": 8,
+      "recall_rule": 0.5714,
+      "precision_rule": 0.5,
+      "recall_ridge": 0.8571,
+      "precision_ridge": 0.75,
+      "recall_ridge_loo": 0.7143,
+      "precision_ridge_loo": 0.625
+    },
+    {
+      "tid": "292",
+      "error": "分词无法对齐",
+      "n_tokens": 53,
+      "n_spacy": 49
+    },
+    {
+      "tid": "293",
+      "n_words": 44,
+      "n_important": 7,
+      "keep": 9,
+      "recall_rule": 0.7143,
+      "precision_rule": 0.5556,
+      "recall_ridge": 0.8571,
+      "precision_ridge": 0.6667,
+      "recall_ridge_loo": 0.8571,
+      "precision_ridge_loo": 0.6667
+    },
+    {
+      "tid": "296",
+      "error": "分词无法对齐",
+      "n_tokens": 61,
+      "n_spacy": 51
+    },
+    {
+      "tid": "299",
+      "n_words": 47,
+      "n_important": 8,
+      "keep": 9,
+      "recall_rule": 0.5,
+      "precision_rule": 0.4444,
+      "recall_ridge": 0.875,
+      "precision_ridge": 0.7778,
+      "recall_ridge_loo": 0.75,
+      "precision_ridge_loo": 0.6667
+    },
+    {
+      "tid": "300",
+      "error": "分词无法对齐",
+      "n_tokens": 50,
+      "n_spacy": 45
+    }
+  ],
+  "note": "历史数字与 ridge 口径最接近（同一批数据训练+评测）；rule 为无泄漏的当前成品"
+}

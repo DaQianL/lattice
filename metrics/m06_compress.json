@@ -1,0 +1,255 @@
+{
+  "A_segment_eval": {
+    "n_segments_used": 30,
+    "n_skipped": 20,
+    "ratios": {
+      "50": {
+        "actual_ratio": 0.3843,
+        "recall_labeled": 0.5943,
+        "precision_labeled": 0.4185,
+        "recall_top20": 0.5829,
+        "precision_top20": 0.3022,
+        "random_recall_top20": 0.2006
+      },
+      "30": {
+        "actual_ratio": 0.2686,
+        "recall_labeled": 0.4289,
+        "precision_labeled": 0.4389,
+        "recall_top20": 0.4068,
+        "precision_top20": 0.3052,
+        "random_recall_top20": 0.2006
+      },
+      "20": {
+        "actual_ratio": 0.2214,
+        "recall_labeled": 0.3709,
+        "precision_labeled": 0.4732,
+        "recall_top20": 0.3591,
+        "precision_top20": 0.3399,
+        "random_recall_top20": 0.2006
+      },
+      "10": {
+        "actual_ratio": 0.2164,
+        "recall_labeled": 0.3669,
+        "precision_labeled": 0.4845,
+        "recall_top20": 0.353,
+        "precision_top20": 0.3501,
+        "random_recall_top20": 0.2006
+      }
+    },
+    "baseline_no_funcwords": {
+      "rec_a": 0.9349,
+      "prec_a": 0.4924,
+      "rec_b": 0.9297,
+      "prec_b": 0.3656,
+      "kept": [
+        31,
+        23,
+        18,
+        21,
+        27,
+        15,
+        16,
+        26,
+        19,
+        26,
+        20,
+        27,
+        26,
+        28,
+        27,
+        26,
+        30,
+        28,
+        24,
+        24,
+        22,
+        21,
+        23,
+        20,
+        26,
+        25,
+        27,
+        21,
+        25,
+        33
+      ],
+      "total": [
+        52,
+        50,
+        49,
+        45,
+        53,
+        39,
+        41,
+        49,
+        41,
+        40,
+        42,
+        41,
+        49,
+        49,
+        46,
+        48,
+        60,
+        53,
+        55,
+        55,
+        40,
+        43,
+        40,
+        45,
+        49,
+        41,
+        44,
+        44,
+        50,
+        47
+      ],
+      "actual_ratio": 0.5179
+    },
+    "samples": [
+      {
+        "tid": "251",
+        "n": 52,
+        "compressed_20": "Guy walks finger hurts doctor runs test Days pass noone come Turns guy finger",
+        "skeleton": "因果(原因:walks → 结果:hurts) ; 目的(原因:walks → 结果:runs) ; 承接(原因:walks → 结果:pass) ; 承接(原因:walks → 后续:come) ; 承接(原因:walks → 后续:Turns) ; 因果(结果:hurts → 结果:runs) ; 因果(结果:hurts → 结果:pass) ; 承接(结果:hurts → 后续:come) ; 因果(结果:hurts → 后续:Turns) ; 因果(结果:runs → 结果:pass) ; 承接(结果:runs → 后续:come) ; 目的(结果:runs → 后续:Turns) ; 承接(结果:pass → 后续:come) ; 目的(结果:pass → 后续:Turns) ; 承接(后续:come → 后续:Turns)",
+        "must": [
+          "come",
+          "days",
+          "doctor",
+          "finger",
+          "guy",
+          "hurts",
+          "noone",
+          "pass",
+          "runs",
+          "test",
+          "turns",
+          "walks"
+        ]
+      },
+      {
+        "tid": "254",
+        "n": 50,
+        "compressed_20": "blonde pushes BMW tells mechanic After works idling says story replies",
+        "skeleton": "承接(先行:pushes → 后续:tells) ; 承接(先行:pushes → 后续:works) ; 承接(先行:pushes → 后续:idling) ; 承接(先行:pushes → 后续:says) ; 承接(先行:pushes → 后续:replies) ; 承接(后续:tells → 后续:works) ; 承接(后续:tells → 后续:idling) ; 承接(后续:tells → 后续:says) ; 承接(后续:tells → 后续:replies) ; 承接(后续:works → 后续:idling) ; 承接(后续:works → 后续:says) ; 承接(后续:works → 后续:replies) ; 承接(后续:idling → 后续:says) ; 承接(后续:idling → 后续:replies) ; 承接(后续:says → 后续:replies)",
+        "must": [
+          "after",
+          "blonde",
+          "bmw",
+          "idling",
+          "mechanic",
+          "pushes",
+          "replies",
+          "says",
+          "story",
+          "tells",
+          "works"
+        ]
+      },
+      {
+        "tid": "255",
+        "n": 49,
+        "compressed_20": "have reason comfort hurt pride girls",
+        "skeleton": "承接(先行:sending → 后续:comfort) ; 承接(先行:sending → 后续:hurt) ; 承接(先行:sending → 后续:go) ; 承接(后续:comfort → 后续:hurt) ; 承接(后续:comfort → 后续:go) ; 承接(后续:hurt → 后续:go)",
+        "must": [
+          "comfort",
+          "girls",
+          "go",
+          "hurt",
+          "pride",
+          "reason",
+          "sending",
+          "when"
+        ]
+      },
+      {
+        "tid": "256",
+        "n": 45,
+        "compressed_20": "comes Linked Life bring So rest know shut clasp put record",
+        "skeleton": "因果(原因:comes → 结果:Linked) ; 因果(原因:comes → 结果:bring) ; 因果(原因:comes → 结果:shut) ; 因果(原因:comes → 结果:know) ; 因果(原因:comes → 结果:put) ; 因果(结果:Linked → 结果:bring) ; 因果(结果:Linked → 结果:shut) ; 因果(结果:Linked → 结果:know) ; 因果(结果:Linked → 结果:put) ; 因果(结果:bring → 结果:shut) ; 因果(结果:bring → 结果:know) ; 因果(结果:bring → 结果:put) ; 因果(结果:shut → 结果:know) ; 因果(结果:shut → 结果:put) ; 因果(结果:know → 结果:put)",
+        "must": [
+          "bring",
+          "clasp",
+          "comes",
+          "know",
+          "life",
+          "linked",
+          "put",
+          "record",
+          "rest",
+          "shut",
+          "so"
+        ]
+      },
+      {
+        "tid": "257",
+        "n": 53,
+        "compressed_20": "whiten While singing lattice green Narrow street Dear walls wait twilight",
+        "skeleton": "承接(先行:hide → 后续:scale) ; 承接(先行:hide → 后续:wait) ; 承接(先行:hide → 后续:falls) ; 承接(后续:scale → 后续:wait) ; 承接(后续:scale → 后续:falls) ; 承接(后续:wait → 后续:falls)",
+        "must": [
+          "dear",
+          "falls",
+          "green",
+          "hide",
+          "lattice",
+          "narrow",
+          "scale",
+          "singing",
+          "street",
+          "twilight",
+          "wait",
+          "walls",
+          "while",
+          "whiten"
+        ]
+      }
+    ],
+    "must_word_keep_rate_at_20pct": 0.9037,
+    "must_words_total": 301
+  },
+  "B_sample_text": {
+    "n_sentences": 5,
+    "words_in": 91,
+    "words_out": 17,
+    "actual_ratio": 0.1868,
+    "per_sentence": [
+      {
+        "sent": "The game began development in 2010 , carrying over a large portion of the work done on Valkyria Chronicles II .",
+        "skeleton": "单句(began)",
+        "compressed_20": "game began development carrying.",
+        "n_in": 21,
+        "n_out": 4
+      },
+      {
+        "sent": "While it retained the standard features of the series , it also underwent multiple adjustments , such as making the game more forgiving for series newcomers .",
+        "skeleton": "承接(先行:retained → 后续:underwent)",
+        "compressed_20": "While retained features underwent adjustments game.",
+        "n_in": 27,
+        "n_out": 6
+      },
+      {
+        "sent": "Character designer Raita Honjou and composer Hitoshi Sakimoto both returned from previous entries , along with Valkyria Chronicles II director Takeshi Ozawa .",
+        "skeleton": "单句(returned)",
+        "compressed_20": "designer returned.",
+        "n_in": 23,
+        "n_out": 2
+      },
+      {
+        "sent": "A large team of writers handled the script .",
+        "skeleton": "单句(handled)",
+        "compressed_20": "team handled script.",
+        "n_in": 9,
+        "n_out": 3
+      },
+      {
+        "sent": "The game 's opening theme was sung by May 'n .",
+        "skeleton": "单句(sung)",
+        "compressed_20": "theme sung.",
+        "n_in": 11,
+        "n_out": 2
+      }
+    ],
+    "compressed_text": "game began development carrying. While retained features underwent adjustments game. designer returned. team handled script. theme sung."
+  }
+}

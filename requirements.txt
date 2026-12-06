@@ -1,0 +1,20 @@
+# Lattice · 运行环境
+# Python 3.12（3.10/3.11 亦可）
+#
+# 关键约束：numpy 必须 < 2.0，否则 spaCy 的 C 扩展无法导入（本项目踩过，见 PART2 #40）
+
+numpy==1.26.4
+scipy==1.11.4
+spacy==3.7.5
+
+# 绘图（仅复现 figures/ 需要）
+matplotlib==3.8.4
+
+# spaCy 英文模型（含 300 维词向量，spaCy 与模型版本需一致）
+# 安装方式：
+#   python -m spacy download en_core_web_md
+# 或手动：
+#   pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_md-3.7.1/en_core_web_md-3.7.1-py3-none-any.whl
+
+# 仅重新抓取语料时需要（本包已附带必要语料）
+# datasets>=2.19.0

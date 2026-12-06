@@ -1,0 +1,1049 @@
+{
+  "A_size": 200,
+  "A2_size": 107,
+  "B_size": 200,
+  "gt_distribution": {
+    "承接": 122,
+    "转折": 48,
+    "让步": 13,
+    "因果": 15,
+    "条件": 2
+  },
+  "gt_distribution_A2": {
+    "承接": 57,
+    "让步": 9,
+    "转折": 33,
+    "因果": 6,
+    "条件": 2
+  },
+  "variants": {
+    "full": {
+      "n": 200,
+      "errors": 0,
+      "relation_hit": 0.605,
+      "segment_ok": 0.585,
+      "usable": 0.585,
+      "samples": [
+        {
+          "sent": "In the three years before the events of Lost in 2004 , he worked with various mercenary organizations in Uganda .",
+          "gt": "承接",
+          "conn": "before",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(worked)"
+        },
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:closed → 后续:attempted)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:performed)"
+        },
+        {
+          "sent": "This is later interspersed with shots of a fully clothed Roberts standing in a shower cubiclem getting increasingly wet .",
+          "gt": "承接",
+          "conn": "later",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:interspersed → 后续:cubiclem)"
+        },
+        {
+          "sent": "However , Winchell observes that this \" series of fanciful analogies ...",
+          "gt": "转折",
+          "conn": "however",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(observes)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "In the latter version , Wu instead learns Chuo Jiao boxing from Zhou during a two month stay in the capital .",
+          "gt": "转折",
+          "conn": "instead",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(learns)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:attempted → 转折:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:expended → 后续:surrender)"
+        },
+        {
+          "sent": "Two of these dimer structures then join side by side , in an antiparallel arrangement , to form a tetramer called a protofilament .",
+          "gt": "承接",
+          "conn": "then",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:join → 后续:form)"
+        }
+      ]
+    },
+    "loose": {
+      "n": 200,
+      "errors": 0,
+      "relation_hit": 0.47,
+      "segment_ok": 0.585,
+      "usable": 0.46,
+      "samples": [
+        {
+          "sent": "In the three years before the events of Lost in 2004 , he worked with various mercenary organizations in Uganda .",
+          "gt": "承接",
+          "conn": "before",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(worked)"
+        },
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [
+            "因果"
+          ],
+          "n_nodes": 2,
+          "skeleton": "因果(原因:closed → 结果:attempted)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:performed)"
+        },
+        {
+          "sent": "This is later interspersed with shots of a fully clothed Roberts standing in a shower cubiclem getting increasingly wet .",
+          "gt": "承接",
+          "conn": "later",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:interspersed → 后续:cubiclem)"
+        },
+        {
+          "sent": "However , Winchell observes that this \" series of fanciful analogies ...",
+          "gt": "转折",
+          "conn": "however",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(observes)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "In the latter version , Wu instead learns Chuo Jiao boxing from Zhou during a two month stay in the capital .",
+          "gt": "转折",
+          "conn": "instead",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(learns)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "目的"
+          ],
+          "n_nodes": 2,
+          "skeleton": "目的(动作:attempted → 目的:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:expended → 后续:surrender)"
+        },
+        {
+          "sent": "Two of these dimer structures then join side by side , in an antiparallel arrangement , to form a tetramer called a protofilament .",
+          "gt": "承接",
+          "conn": "then",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:join → 后续:form)"
+        }
+      ]
+    },
+    "comma": {
+      "n": 200,
+      "errors": 0,
+      "relation_hit": 0.66,
+      "segment_ok": 0.49,
+      "usable": 0.485,
+      "samples": [
+        {
+          "sent": "In the three years before the events of Lost in 2004 , he worked with various mercenary organizations in Uganda .",
+          "gt": "承接",
+          "conn": "before",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:years → 后续:worked)"
+        },
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(closed)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:reopened)"
+        },
+        {
+          "sent": "This is later interspersed with shots of a fully clothed Roberts standing in a shower cubiclem getting increasingly wet .",
+          "gt": "承接",
+          "conn": "later",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(interspersed)"
+        },
+        {
+          "sent": "However , Winchell observes that this \" series of fanciful analogies ...",
+          "gt": "转折",
+          "conn": "however",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:However → 转折:observes)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "In the latter version , Wu instead learns Chuo Jiao boxing from Zhou during a two month stay in the capital .",
+          "gt": "转折",
+          "conn": "instead",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:version → 转折:learns)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:attempted → 转折:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(expended)"
+        },
+        {
+          "sent": "Two of these dimer structures then join side by side , in an antiparallel arrangement , to form a tetramer called a protofilament .",
+          "gt": "承接",
+          "conn": "then",
+          "types": [
+            "承接",
+            "承接",
+            "承接"
+          ],
+          "n_nodes": 3,
+          "skeleton": "承接(先行:join → 后续:arrangement) ; 承接(先行:join → 后续:form) ; 承接(后续:arrangement → 后续:form)"
+        }
+      ]
+    },
+    "nothr": {
+      "n": 200,
+      "errors": 0,
+      "relation_hit": 0.605,
+      "segment_ok": 0.585,
+      "usable": 0.585,
+      "samples": [
+        {
+          "sent": "In the three years before the events of Lost in 2004 , he worked with various mercenary organizations in Uganda .",
+          "gt": "承接",
+          "conn": "before",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(worked)"
+        },
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:closed → 后续:attempted)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:performed)"
+        },
+        {
+          "sent": "This is later interspersed with shots of a fully clothed Roberts standing in a shower cubiclem getting increasingly wet .",
+          "gt": "承接",
+          "conn": "later",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:interspersed → 后续:cubiclem)"
+        },
+        {
+          "sent": "However , Winchell observes that this \" series of fanciful analogies ...",
+          "gt": "转折",
+          "conn": "however",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(observes)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "In the latter version , Wu instead learns Chuo Jiao boxing from Zhou during a two month stay in the capital .",
+          "gt": "转折",
+          "conn": "instead",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(learns)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:attempted → 转折:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:expended → 后续:surrender)"
+        },
+        {
+          "sent": "Two of these dimer structures then join side by side , in an antiparallel arrangement , to form a tetramer called a protofilament .",
+          "gt": "承接",
+          "conn": "then",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:join → 后续:form)"
+        }
+      ]
+    }
+  },
+  "variants_A2": {
+    "full": {
+      "n": 107,
+      "errors": 0,
+      "relation_hit": 0.8692,
+      "segment_ok": 0.8318,
+      "usable": 0.8318,
+      "samples": [
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:closed → 后续:attempted)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:performed)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:attempted → 转折:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:expended → 后续:surrender)"
+        },
+        {
+          "sent": "When the Klingon marauders arrive , the colony appears deserted and silent .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:arrive → 后续:appears)"
+        },
+        {
+          "sent": "After they depart , Archer is rewarded with 2 @,@ 000 liters of deuterium by the grateful miners .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:depart → 后续:rewarded)"
+        },
+        {
+          "sent": "Although not a Nobel Prize winner , James Joyce is widely considered to be one of the most significant writers of the 20th century .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(considered)"
+        },
+        {
+          "sent": "Skye has a strong folk music tradition , although in recent years dance and rock music have been growing in popularity on the island .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:Skye → 主句:growing)"
+        },
+        {
+          "sent": "The Isle of Skye Music Festival featured sets from The Fun Lovin ' Criminals and Sparks , but collapsed in 2007 .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:featured → 转折:collapsed)"
+        }
+      ]
+    },
+    "loose": {
+      "n": 107,
+      "errors": 0,
+      "relation_hit": 0.6449,
+      "segment_ok": 0.8318,
+      "usable": 0.6262,
+      "samples": [
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [
+            "因果"
+          ],
+          "n_nodes": 2,
+          "skeleton": "因果(原因:closed → 结果:attempted)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:performed)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "目的"
+          ],
+          "n_nodes": 2,
+          "skeleton": "目的(动作:attempted → 目的:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:expended → 后续:surrender)"
+        },
+        {
+          "sent": "When the Klingon marauders arrive , the colony appears deserted and silent .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:arrive → 后续:appears)"
+        },
+        {
+          "sent": "After they depart , Archer is rewarded with 2 @,@ 000 liters of deuterium by the grateful miners .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:depart → 后续:rewarded)"
+        },
+        {
+          "sent": "Although not a Nobel Prize winner , James Joyce is widely considered to be one of the most significant writers of the 20th century .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(considered)"
+        },
+        {
+          "sent": "Skye has a strong folk music tradition , although in recent years dance and rock music have been growing in popularity on the island .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:Skye → 主句:growing)"
+        },
+        {
+          "sent": "The Isle of Skye Music Festival featured sets from The Fun Lovin ' Criminals and Sparks , but collapsed in 2007 .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:featured → 转折:collapsed)"
+        }
+      ]
+    },
+    "comma": {
+      "n": 107,
+      "errors": 0,
+      "relation_hit": 0.6916,
+      "segment_ok": 0.5794,
+      "usable": 0.5794,
+      "samples": [
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(closed)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:reopened)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:attempted → 转折:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(expended)"
+        },
+        {
+          "sent": "When the Klingon marauders arrive , the colony appears deserted and silent .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:arrive → 后续:appears)"
+        },
+        {
+          "sent": "After they depart , Archer is rewarded with 2 @,@ 000 liters of deuterium by the grateful miners .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:depart → 后续:rewarded)"
+        },
+        {
+          "sent": "Although not a Nobel Prize winner , James Joyce is widely considered to be one of the most significant writers of the 20th century .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:Nobel → 主句:considered)"
+        },
+        {
+          "sent": "Skye has a strong folk music tradition , although in recent years dance and rock music have been growing in popularity on the island .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:Skye → 主句:growing)"
+        },
+        {
+          "sent": "The Isle of Skye Music Festival featured sets from The Fun Lovin ' Criminals and Sparks , but collapsed in 2007 .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:featured → 转折:collapsed)"
+        }
+      ]
+    },
+    "nothr": {
+      "n": 107,
+      "errors": 0,
+      "relation_hit": 0.8692,
+      "segment_ok": 0.8318,
+      "usable": 0.8318,
+      "samples": [
+        {
+          "sent": "When it was reported , Protomycena electra was the third species of fossil agaric fungus to be described .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:reported → 后续:described)"
+        },
+        {
+          "sent": "The cathedral was closed for four years while President Plutarco Elías Calles attempted to enforce Mexico 's anti - religious laws .",
+          "gt": "承接",
+          "conn": "while",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:closed → 后续:attempted)"
+        },
+        {
+          "sent": "After the Mexican government and the papacy came to terms and major renovations were performed on the cathedral , it reopened in 1930 .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:came → 后续:performed)"
+        },
+        {
+          "sent": "Although 17 subspecies are recognized , this number may be excessive .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:recognized → 主句:number)"
+        },
+        {
+          "sent": "When both rates of movement are known , the space velocity of the star relative to the Sun or the galaxy can be computed .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:known → 后续:computed)"
+        },
+        {
+          "sent": "The Commandos attempted to get through the narrow streets of the town and into the surrounding countryside , but were eventually surrounded .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:attempted → 转折:surrounded)"
+        },
+        {
+          "sent": "When their ammunition was expended their only option was to surrender .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:expended → 后续:surrender)"
+        },
+        {
+          "sent": "When the Klingon marauders arrive , the colony appears deserted and silent .",
+          "gt": "承接",
+          "conn": "when",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:arrive → 后续:appears)"
+        },
+        {
+          "sent": "After they depart , Archer is rewarded with 2 @,@ 000 liters of deuterium by the grateful miners .",
+          "gt": "承接",
+          "conn": "after",
+          "types": [
+            "承接"
+          ],
+          "n_nodes": 2,
+          "skeleton": "承接(先行:depart → 后续:rewarded)"
+        },
+        {
+          "sent": "Although not a Nobel Prize winner , James Joyce is widely considered to be one of the most significant writers of the 20th century .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [],
+          "n_nodes": 1,
+          "skeleton": "单句(considered)"
+        },
+        {
+          "sent": "Skye has a strong folk music tradition , although in recent years dance and rock music have been growing in popularity on the island .",
+          "gt": "让步",
+          "conn": "although",
+          "types": [
+            "让步"
+          ],
+          "n_nodes": 2,
+          "skeleton": "让步(让步:Skye → 主句:growing)"
+        },
+        {
+          "sent": "The Isle of Skye Music Festival featured sets from The Fun Lovin ' Criminals and Sparks , but collapsed in 2007 .",
+          "gt": "转折",
+          "conn": "but",
+          "types": [
+            "转折"
+          ],
+          "n_nodes": 2,
+          "skeleton": "转折(让步:featured → 转折:collapsed)"
+        }
+      ]
+    }
+  },
+  "B_set": {
+    "full": {
+      "n": 200,
+      "multi_clause": 49,
+      "linked_without_conn": 21,
+      "pollution_rate": 0.4286
+    },
+    "loose": {
+      "n": 200,
+      "multi_clause": 49,
+      "linked_without_conn": 21,
+      "pollution_rate": 0.4286
+    },
+    "comma": {
+      "n": 200,
+      "multi_clause": 49,
+      "linked_without_conn": 21,
+      "pollution_rate": 0.4286
+    },
+    "nothr": {
+      "n": 200,
+      "multi_clause": 49,
+      "linked_without_conn": 49,
+      "pollution_rate": 1.0
+    }
+  }
+}

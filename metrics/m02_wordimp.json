@@ -1,0 +1,114 @@
+{
+  "A_seed_news_LOO": {
+    "n_segments": 10,
+    "n_words": 529,
+    "n_important": 75,
+    "n_features": 23,
+    "folds": [
+      {
+        "tid": "259",
+        "n_words": 48,
+        "n_important": 7,
+        "rho": 0.5774
+      },
+      {
+        "tid": "272",
+        "n_words": 54,
+        "n_important": 7,
+        "rho": 0.4899
+      },
+      {
+        "tid": "288",
+        "n_words": 47,
+        "n_important": 7,
+        "rho": 0.5375
+      },
+      {
+        "tid": "290",
+        "n_words": 57,
+        "n_important": 8,
+        "rho": 0.5188
+      },
+      {
+        "tid": "291",
+        "n_words": 51,
+        "n_important": 8,
+        "rho": 0.5714
+      },
+      {
+        "tid": "292",
+        "n_words": 53,
+        "n_important": 7,
+        "rho": 0.5319
+      },
+      {
+        "tid": "293",
+        "n_words": 54,
+        "n_important": 7,
+        "rho": 0.5288
+      },
+      {
+        "tid": "296",
+        "n_words": 61,
+        "n_important": 9,
+        "rho": 0.512
+      },
+      {
+        "tid": "299",
+        "n_words": 54,
+        "n_important": 8,
+        "rho": 0.5619
+      },
+      {
+        "tid": "300",
+        "n_words": 50,
+        "n_important": 7,
+        "rho": 0.5372
+      }
+    ],
+    "mean_rho": 0.5367,
+    "std_rho": 0.0259,
+    "role_prior_only_rho": 0.3517,
+    "note": "特征 = 13 角色 one-hot + 5 词性 + IDF/PROPN/NUM/位置/句长"
+  },
+  "B_wordimp_holdout": {
+    "n_segments": 50,
+    "n_words": 2861,
+    "n_train_segments": 40,
+    "n_test_segments": 10,
+    "ablation_holdout_rho": {
+      "onlyTF": -0.3146,
+      "M+IDF+POS": 0.5023,
+      "+TF": 0.5014,
+      "+ENT": 0.509
+    },
+    "single_feature_diag_rho": {
+      "成分分(角色)": 0.4086,
+      "TF 切题": -0.2973,
+      "IDF 罕见": 0.2073,
+      "专名": 0.2192,
+      "数字": 0.1169
+    },
+    "label_def": "y_i = 1 / 该词在多人排序中的平均名次（未标注词 y=0）"
+  },
+  "B_residual_stats": {
+    "feature": "+ENT",
+    "n": 582,
+    "resid_mean": 0.00115,
+    "resid_std": 0.17774,
+    "resid_by_decile": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06027,
+      -0.05165,
+      -0.392
+    ],
+    "pred_std": 0.09412,
+    "y_std": 0.19416
+  }
+}

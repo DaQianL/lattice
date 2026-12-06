@@ -1,0 +1,56 @@
+{
+  "维基相邻句": {
+    "n_samples": 2499,
+    "n_features": 55,
+    "n_classes_present": 7,
+    "label_distribution": {
+      "因果": 238,
+      "目的": 247,
+      "承接": 296,
+      "条件": 19,
+      "转折": 102,
+      "让步": 43,
+      "单句": 1554
+    },
+    "majority_class": "单句",
+    "majority_baseline_acc": 0.6218,
+    "fold_acc": [
+      0.28,
+      0.23,
+      0.246,
+      0.25,
+      0.2405
+    ],
+    "mean_acc": 0.2493,
+    "std_acc": 0.0168,
+    "mean_macro_f1": 0.1311,
+    "lift_vs_baseline": -0.3726
+  },
+  "电影对白相邻句": {
+    "n_samples": 2500,
+    "n_features": 55,
+    "n_classes_present": 7,
+    "label_distribution": {
+      "因果": 325,
+      "目的": 310,
+      "承接": 382,
+      "条件": 112,
+      "转折": 136,
+      "让步": 2,
+      "单句": 1233
+    },
+    "majority_class": "单句",
+    "majority_baseline_acc": 0.4932,
+    "fold_acc": [
+      0.21,
+      0.2,
+      0.17,
+      0.212,
+      0.164
+    ],
+    "mean_acc": 0.1912,
+    "std_acc": 0.0203,
+    "mean_macro_f1": 0.1373,
+    "lift_vs_baseline": -0.302
+  }
+}

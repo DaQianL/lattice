@@ -1,0 +1,56 @@
+候选池 top-200，每句取 top-8
+
+========================================================================================
+半句：Because the road was closed, the bus was ___
+关系：因果   上下文中心词：bus   标准答案：cancelled/delayed/late/stopped
+  C 纯语义    bus taxi truck boat canoe airplane cabin car   [未中]
+  A 权重排序   truck bar tow street drive taxi hoist parking   [未中]
+  B 角色适配   bus cruise canoe train park cabin boat road   [未中]
+
+========================================================================================
+半句：She ate a lot, so she felt ___
+关系：因果   上下文中心词：felt   标准答案：bad/full/sick/tired
+  C 纯语义    feel feelin feeling someones never everybody somebody herself   [未中]
+  A 权重排序   never feelin feels really feeling nothing always too   [未中]
+  B 角色适配   feelin feeling feels feelings feel laughter think everybody   [未中]
+
+========================================================================================
+半句：Although it was raining, we went ___
+关系：让步   上下文中心词：went   标准答案：ahead/out/outside
+  C 纯语义    wait go forget get let tomorrow maybe want   [未中]
+  A 权重排序   going want doing decide know see gotten let   [未中]
+  B 角色适配   wait get tomorrow go forget come now hurry   [未中]
+
+========================================================================================
+半句：He worked hard but ___
+关系：转折   上下文中心词：hard   标准答案：could/did/failed/lost
+  C 纯语义    never ever overwork because everything actually salient really   [未中]
+  A 权重排序   never still nothing really though alright thinking always   [未中]
+  B 角色适配   never overwork nothing still hard getter enough much   [未中]
+
+========================================================================================
+半句：The company fired him, so he ___
+关系：因果   上下文中心词：fired   标准答案：angry/left/quit/sued
+  C 纯语义    never ever once finally himself again somebody supposedly   [未中]
+  A 权重排序   never finally still nothing eventually already accidentally ever   [未中]
+  B 角色适配   once finally nobody already again himself somebody everybody   [未中]
+
+========================================================================================
+半句：After the rain stopped, we went for a ___
+关系：因果   上下文中心词：went   标准答案：drive/hike/run/walk
+  C 纯语义    take taketh decide come make needy need spend   [未中]
+  A 权重排序   going doing decide want choosing need forgiving better   [未中]
+  B 角色适配   take spend come prepare decide now begin taketh   [未中]
+
+========================================================================================
+半句：The dog barked at the ___
+关系：无   上下文中心词：barked   标准答案：cat/man/postman/stranger
+  C 纯语义    dog bark cat kitten meow paw shrew squirrel   [★命中第3]
+  A 权重排序   dog doe bites sheep cat cats grass smell   [★命中第5]
+  B 角色适配   bark snake bee boar stalk bites frog squirrel   [未中]
+
+========================================================================================
+命中情况（7 句，取 top-8）：
+  C 纯语义    命中 1/7   平均名次 3.0
+  A 权重排序   命中 1/7   平均名次 5.0
+  B 角色适配   命中 0/7   平均名次 0.0

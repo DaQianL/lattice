@@ -1,0 +1,257 @@
+{
+  "epochs": 40,
+  "history": [
+    {
+      "ep": 1,
+      "train_loss": 89462.46,
+      "train_acc": 0.7214,
+      "holdout_acc": 0.7139
+    },
+    {
+      "ep": 2,
+      "train_loss": 76744.65,
+      "train_acc": 0.7391,
+      "holdout_acc": 0.7239
+    },
+    {
+      "ep": 3,
+      "train_loss": 72046.08,
+      "train_acc": 0.7547,
+      "holdout_acc": 0.7342
+    },
+    {
+      "ep": 4,
+      "train_loss": 68899.25,
+      "train_acc": 0.7575,
+      "holdout_acc": 0.7322
+    },
+    {
+      "ep": 5,
+      "train_loss": 66756.14,
+      "train_acc": 0.7709,
+      "holdout_acc": 0.7388
+    },
+    {
+      "ep": 6,
+      "train_loss": 64731.33,
+      "train_acc": 0.7803,
+      "holdout_acc": 0.7429
+    },
+    {
+      "ep": 7,
+      "train_loss": 63348.09,
+      "train_acc": 0.7856,
+      "holdout_acc": 0.7415
+    },
+    {
+      "ep": 8,
+      "train_loss": 61976.43,
+      "train_acc": 0.7904,
+      "holdout_acc": 0.7428
+    },
+    {
+      "ep": 9,
+      "train_loss": 60620.03,
+      "train_acc": 0.7968,
+      "holdout_acc": 0.7426
+    },
+    {
+      "ep": 10,
+      "train_loss": 59764.19,
+      "train_acc": 0.7954,
+      "holdout_acc": 0.7399
+    },
+    {
+      "ep": 11,
+      "train_loss": 58703.5,
+      "train_acc": 0.8045,
+      "holdout_acc": 0.7417
+    },
+    {
+      "ep": 12,
+      "train_loss": 57759.96,
+      "train_acc": 0.8001,
+      "holdout_acc": 0.7393
+    },
+    {
+      "ep": 13,
+      "train_loss": 56979.15,
+      "train_acc": 0.8005,
+      "holdout_acc": 0.7382
+    },
+    {
+      "ep": 14,
+      "train_loss": 56170.15,
+      "train_acc": 0.8076,
+      "holdout_acc": 0.7407
+    },
+    {
+      "ep": 15,
+      "train_loss": 55575.24,
+      "train_acc": 0.8139,
+      "holdout_acc": 0.74
+    },
+    {
+      "ep": 16,
+      "train_loss": 54936.1,
+      "train_acc": 0.8165,
+      "holdout_acc": 0.7428
+    },
+    {
+      "ep": 17,
+      "train_loss": 54457.79,
+      "train_acc": 0.8192,
+      "holdout_acc": 0.7364
+    },
+    {
+      "ep": 18,
+      "train_loss": 53659.44,
+      "train_acc": 0.8165,
+      "holdout_acc": 0.7373
+    },
+    {
+      "ep": 19,
+      "train_loss": 53139.54,
+      "train_acc": 0.821,
+      "holdout_acc": 0.7372
+    },
+    {
+      "ep": 20,
+      "train_loss": 52497.16,
+      "train_acc": 0.8254,
+      "holdout_acc": 0.7401
+    },
+    {
+      "ep": 21,
+      "train_loss": 52239.96,
+      "train_acc": 0.823,
+      "holdout_acc": 0.7417
+    },
+    {
+      "ep": 22,
+      "train_loss": 51723.9,
+      "train_acc": 0.8275,
+      "holdout_acc": 0.7409
+    },
+    {
+      "ep": 23,
+      "train_loss": 51300.54,
+      "train_acc": 0.8222,
+      "holdout_acc": 0.7373
+    },
+    {
+      "ep": 24,
+      "train_loss": 50864.78,
+      "train_acc": 0.8239,
+      "holdout_acc": 0.7321
+    },
+    {
+      "ep": 25,
+      "train_loss": 50215.82,
+      "train_acc": 0.8289,
+      "holdout_acc": 0.7374
+    },
+    {
+      "ep": 26,
+      "train_loss": 50070.31,
+      "train_acc": 0.8305,
+      "holdout_acc": 0.7358
+    },
+    {
+      "ep": 27,
+      "train_loss": 49624.02,
+      "train_acc": 0.8164,
+      "holdout_acc": 0.7281
+    },
+    {
+      "ep": 28,
+      "train_loss": 49548.82,
+      "train_acc": 0.8326,
+      "holdout_acc": 0.7371
+    },
+    {
+      "ep": 29,
+      "train_loss": 48718.81,
+      "train_acc": 0.8307,
+      "holdout_acc": 0.7354
+    },
+    {
+      "ep": 30,
+      "train_loss": 48467.55,
+      "train_acc": 0.8386,
+      "holdout_acc": 0.7368
+    },
+    {
+      "ep": 31,
+      "train_loss": 48202.29,
+      "train_acc": 0.8382,
+      "holdout_acc": 0.7397
+    },
+    {
+      "ep": 32,
+      "train_loss": 48003.23,
+      "train_acc": 0.8322,
+      "holdout_acc": 0.7333
+    },
+    {
+      "ep": 33,
+      "train_loss": 47679.78,
+      "train_acc": 0.8434,
+      "holdout_acc": 0.735
+    },
+    {
+      "ep": 34,
+      "train_loss": 47477.63,
+      "train_acc": 0.8247,
+      "holdout_acc": 0.7266
+    },
+    {
+      "ep": 35,
+      "train_loss": 46867.65,
+      "train_acc": 0.8413,
+      "holdout_acc": 0.7314
+    },
+    {
+      "ep": 36,
+      "train_loss": 46710.14,
+      "train_acc": 0.8411,
+      "holdout_acc": 0.7336
+    },
+    {
+      "ep": 37,
+      "train_loss": 46536.98,
+      "train_acc": 0.8387,
+      "holdout_acc": 0.7253
+    },
+    {
+      "ep": 38,
+      "train_loss": 46443.35,
+      "train_acc": 0.834,
+      "holdout_acc": 0.7284
+    },
+    {
+      "ep": 39,
+      "train_loss": 45981.09,
+      "train_acc": 0.8367,
+      "holdout_acc": 0.7301
+    },
+    {
+      "ep": 40,
+      "train_loss": 45582.3,
+      "train_acc": 0.8428,
+      "holdout_acc": 0.7311
+    }
+  ],
+  "final_holdout_acc": 0.7311,
+  "saved_model_acc": 0.7311059757844031,
+  "per_class_recall": {
+    "因果": 0.5932,
+    "目的": 0.5508,
+    "承接": 0.3813,
+    "无关系": 0.8943
+  },
+  "n_train": 119864,
+  "n_test": 61448,
+  "train_seconds": 48.5,
+  "note": "重训不覆盖磁盘权重；与已保存模型的差异来自训练过程中的随机数消耗顺序"
+}
