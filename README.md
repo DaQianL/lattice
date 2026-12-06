@@ -66,3 +66,17 @@ code/  data/  tools/  metrics/  figures/  logs/  DATA_MANIFEST.md
 - `data/wordimp/` — **CC BY 4.0**（Osuský & Javorský 2024, LINDAT）
 
 第三方资源完整署名见包内 `NOTICE.md`。
+
+---
+
+## 一个需要手动补的文件
+
+`data/kg_sem_vec.npy`（45 MB）**没有进仓库**。
+
+原因：GitHub 的 REST 接口对单次请求体有约 50 MB 的上限，这个文件 base64 编码后是 60.6 MB，`/git/blobs` 和 `/contents` 都会返回 `422 too large`；而 `git push` 在本次发布所用的网络下不可达。仓库里其余 180 个文件已全部就位。
+
+需要它的话，从 [Release 的完整包](../../releases/latest) 里解出来放到 `data/` 即可：
+
+    unzip LatticeOpen_v1.zip "data/kg_sem_vec.npy" -d .
+
+消费它的共有 16 个脚本：`build_relfn*.py`、`build_weight_unified*.py`、`verify_unified.py`、`analyze_sentence*.py`。
